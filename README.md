@@ -4,7 +4,7 @@ I installed and tested this repository for **Ubuntu 24.04 LTS** and **Magento 2.
 
 ## About me ##
 Hi, I am an Expert Magento 2 Developer with 10+ years of experience. I have deep experience of Magento 2 development, customization, and bug fixing. Please feel free to contact me if you need Magento 2 development help.
-* Email - pandurangmbabar5@gamil.com
+* Email - pandurangmbabar5@gmail.com
 
 ## 1. Docker and Docker-Compose ##
    1. First, we must install docker and docker-compose on your Ubuntu machine. If docker and docker-compose are not installed on your device, please use the steps below to install them.
